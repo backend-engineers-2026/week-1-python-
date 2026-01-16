@@ -1,2 +1,2 @@
 # week-1-python-
-Everyone's Week 1 practice
+Everyone's Week 1 practices
