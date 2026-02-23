@@ -113,7 +113,7 @@ Post your update!
 
 ---
 
-### FRIDAY JAN 23
+### FRIDAY JAN 24
 
 **Daily Standup (9 AM):**
 Post your update!
